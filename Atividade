@@ -1,0 +1,94 @@
+Engenharia de Requisitos Atividade Entrevistas SGA Equipe: Guilherme Augusto P. de A. e Silva
+
+Persona: Maria (Coordenadora de Curso) 15 anos de experiência, usa planilhas para tudo. Objetivo da Entrevista: Entender a dependência de planilhas e mapear necessidades gerenciais do curso.
+• Projeto: Sistema de Gestão Acadêmica (SGA) • Entrevistador • Entrevistada: Maria (Coordenadora) • Data: 24/03/2026 • Local: Sala da Coordenação • Duração: 45–60 minutos
+
+Contexto
+Qual a sua rotina diária na coordenação? — Aberta
+Usa planilhas todos os dias? — Fechada
+Como acompanha o desempenho das turmas? — Aberta
+
+Processo Atual
+Como consolida os dados de fechamento? — Aberta
+Quais dados específicos exporta para o Excel? — Aberta
+O sistema trava ao gerar os relatórios? — Fechada
+Quais os maiores gargalos na extração de dados? — Aberta
+O que funciona bem na ferramenta atual? — Aberta
+
+Necessidades
+
+O que automatizaria no seu dia a dia? — Aberta
+
+Quais indicadores gráficos são essenciais? — Aberta
+
+Gostaria de alertas de notas pendentes? — Fechada
+
+Que relatórios o MEC exige de você? — Aberta
+
+Como seria o painel gerencial ideal? — Aberta
+
+Validação
+Faltou falarmos de algum processo administrativo? — Aberta
+A integração com o Excel é o principal problema? — Fechada
+
+Persona: João (Suporte de TI) Responsável pela infraestrutura do servidor e resolução de chamados técnicos. Objetivo da Entrevista: Identificar gargalos técnicos, causas de lentidão e necessidades de monitoramento.
+
+Informações Gerais • Projeto: Sistema de Gestão Acadêmica (SGA) • Entrevistador • Entrevistado: João (Suporte de TI) • Data: 24/03/2026 • Local: Laboratório de TI • Duração: 45–60 minutos
+
+Contexto
+Qual sua função na equipe técnica? — Aberta
+Há quanto tempo atende esse sistema? — Fechada
+Como é o volume de chamados? — Aberta
+
+Processo Atual
+Como identifica a causa de uma lentidão? — Aberta
+Quais ferramentas de log utiliza hoje? — Aberta
+O servidor cai no final do semestre? — Fechada
+Quais as falhas mais relatadas pelos professores? — Aberta
+O que a arquitetura atual tem de positivo? — Aberta
+
+Necessidades
+
+O que mudaria no banco de dados? — Aberta
+
+Quais automações de backup são essenciais? — Aberta
+
+Precisa de um dashboard de monitoramento? — Fechada
+
+Como gerenciar os perfis de acesso idealmente? — Aberta
+
+Como seria a infraestrutura perfeita? — Aberta
+
+Validação
+Esquecemos de algum gargalo crítico do servidor? — Aberta
+O pico de acessos simultâneos é o maior desafio? — Fechada
+
+Requisitos Identificados
+RF (Funcionais)
+• Módulo de importação e exportação nativa em Excel
+• Dashboards gerenciais com gráficos de desempenho
+• Painel de monitoramento de saúde do servidor para a TI
+• Sistema de alertas para professores com diários pendentes
+• Geração automática de relatórios formatados para o MEC
+
+RNF (Não Funcionais)
+• O processamento de relatórios pesados deve ocorrer em até 5 segundos
+• A arquitetura deve suportar altos picos de conexões simultâneas sem queda
+• Banco de dados deve registrar logs de auditoria contra perdas
+• Interface gerencial responsiva com foco em acessibilidade
+
+RN (Regras de Negócio)
+• Apenas o perfil "Coordenador" tem acesso aos relatórios de evasão de todo o curso
+• Permissões de administrador do sistema são exclusivas do setor de TI
+• Alterações críticas no banco de dados devem exigir dupla autenticação
+
+Reflexão
+O que funcionou bem:
+• Adaptação ágil do funil para perfis de gestão e de infraestrutura
+• Mapeamento claro das ferramentas alternativas usadas no dia a dia
+• Perguntas fechadas eficazes para confirmar problemas técnicos recorrentes
+
+O que pode melhorar:
+• Dar mais tempo de silêncio nas perguntas abertas complexas
+• Aprofundar mais a técnica de paráfrase (escuta ativa)
+• Detalhar melhor as respostas vagas sobre processos de segurança
